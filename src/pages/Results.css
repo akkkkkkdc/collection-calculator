@@ -1,0 +1,143 @@
+.results {
+  padding: 16px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.back-btn {
+  background: transparent;
+  color: #6366f1;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 8px 0;
+}
+
+.plans-table {
+  background: #1a1a2e;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.table-header {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.5fr 1.5fr;
+  padding: 12px 8px;
+  background: #252540;
+  font-size: 12px;
+  color: #888;
+  text-align: center;
+}
+
+.plan-row-wrapper {
+  border-bottom: 1px solid #2a2a45;
+}
+
+.plan-row-wrapper:last-child {
+  border-bottom: none;
+}
+
+.plan-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1.5fr 1.5fr;
+  padding: 14px 8px;
+  text-align: center;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.plan-row:active {
+  background: #252540;
+}
+
+.plan-row.expanded {
+  background: #252540;
+}
+
+.plan-name {
+  font-weight: bold;
+  color: #6366f1;
+}
+
+.plan-detail {
+  background: #0f0f1a;
+  padding: 12px;
+  animation: slideDown 0.2s ease;
+}
+
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.plan-detail table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.plan-detail th,
+.plan-detail td {
+  padding: 8px 4px;
+  text-align: center;
+}
+
+.plan-detail th {
+  color: #666;
+  font-weight: normal;
+  font-size: 11px;
+}
+
+.plan-detail tbody tr {
+  border-bottom: 1px solid #1a1a2e;
+}
+
+.plan-detail tbody tr:last-child {
+  border-bottom: none;
+}
+
+.total-row {
+  background: #252540;
+  font-weight: bold;
+}
+
+.total-row td {
+  padding: 10px 4px;
+}
+
+.no-result {
+  padding: 40px;
+  text-align: center;
+  color: #666;
+}
+
+.back-btn-bottom {
+  width: 100%;
+  background: #252540;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  border-radius: 12px;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 16px;
+}

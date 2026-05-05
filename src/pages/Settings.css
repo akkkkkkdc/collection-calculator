@@ -1,0 +1,93 @@
+.settings {
+  padding: 16px;
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.header h2 {
+  font-size: 18px;
+  margin: 0;
+}
+
+.back-btn {
+  background: transparent;
+  color: #6366f1;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  padding: 8px 0;
+}
+
+.settings-content {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.section {
+  background: #1a1a2e;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.section h3 {
+  margin: 0 0 8px 0;
+  font-size: 15px;
+}
+
+.section .desc {
+  margin: 0 0 16px 0;
+  font-size: 13px;
+  color: #666;
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.input-row:last-child {
+  margin-bottom: 0;
+}
+
+.input-row label {
+  min-width: 80px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.input-row input {
+  flex: 1;
+  background: #0f0f1a;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 10px 12px;
+  color: #fff;
+  font-size: 16px;
+  text-align: right;
+}
+
+.input-row input:focus {
+  outline: none;
+  border-color: #6366f1;
+}
+
+.save-btn {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: #fff;
+  border: none;
+  padding: 16px;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
