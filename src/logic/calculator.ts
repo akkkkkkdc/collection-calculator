@@ -157,15 +157,17 @@ export function calculatePlans(params: InputParams): { strict: Plan[]; fallback:
     };
   }
 
-  // 严格组合
+  // 严格组合：紫、金、红都必须是严格公式
   for (const purple of purpleStrict) {
     for (const gold of goldStrict) {
       const remaining = params.totalItems - whiteGreenCount - params.blue.count - purple - gold;
       if (remaining < 0) continue;
-      const red = remaining;
-      const totalGrid = calcTotalGrid(purple, gold, red);
+      // 红也必须满足严格公式，否则跳过
+      const redStrict = validateStrict(params.red.avgGrid, remaining);
+      if (!redStrict.valid) continue;
+      const totalGrid = calcTotalGrid(purple, gold, remaining);
       if (totalGrid < params.gridMin || totalGrid > params.gridMax) continue;
-      const plan = makePlan(purple, gold, red, 'strict');
+      const plan = makePlan(purple, gold, remaining, 'strict');
       plan.name = planNames[strictIdx] || `${strictIdx + 1}`;
       strictPlans.push(plan);
       strictIdx++;
